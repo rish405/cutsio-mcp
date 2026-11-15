@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cutsio",
+  "version": "1.0.0",
+  "description": "Search and organize a Cutsio video workspace.",
+  "author": {
+    "name": "Cutsio",
+    "url": "https://cutsio.com"
+  },
+  "homepage": "https://cutsio.com/mcp",
+  "keywords": ["video", "search", "transcripts", "media-asset-management"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cutsio",
+        "shortDescription": "Search and organize your video workspace",
+        "longDescription": "Search a Cutsio workspace by keyword or natural language, find exact moments in transcripts, read asset metadata, list assets by folder or collection, check plan usage, and organize assets into folders. Cutsio only accesses the workspace of the person who signs in.",
+        "developerName": "Cutsio",
+        "category": "Productivity",
+        "capabilities": [
+          "Search video assets",
+          "Search transcripts",
+          "Read metadata",
+          "Organize folders"
+        ],
+        "websiteURL": "https://cutsio.com",
+        "supportURL": "https://cutsio.com",
+        "privacyPolicyURL": "https://cutsio.com/privacy-policy",
+        "termsOfServiceURL": "https://cutsio.com/terms-of-service",
+        "defaultPrompt": [
+          "Find the drone shots from the Lisbon shoot.",
+          "Where does she explain the pricing change?",
+          "List everything that isn't in a folder."
+        ],
+        "brandColor": "#000000",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
