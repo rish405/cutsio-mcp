@@ -8,23 +8,25 @@
     "url": "https://cutsio.com"
   },
   "homepage": "https://cutsio.com/mcp",
-  "keywords": ["video", "search", "transcripts", "media-asset-management"],
+  "keywords": ["video", "search", "visual-search", "transcripts", "media-asset-management"],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Cutsio",
-        "shortDescription": "Search and organize your video workspace",
-        "longDescription": "Search a Cutsio workspace by keyword or natural language, find exact moments in transcripts, read asset metadata, list assets by folder or collection, check plan usage, and organize assets into folders. Cutsio only accesses the workspace of the person who signs in.",
+        "shortDescription": "Search and organize videos",
+        "longDescription": "Search a Cutsio workspace by keyword, natural language, or visual and audio scenes, find timestamped moments in transcripts, inspect visual storyboards and technical metadata, manage review comments, check plan usage, update asset metadata, and organize videos into folders and collections. Cutsio only accesses the workspace of the person who signs in.",
         "developerName": "Cutsio",
         "category": "Productivity",
         "capabilities": [
           "Search video assets",
+          "Search visual and audio moments",
           "Search transcripts",
-          "Read metadata",
-          "Organize folders"
+          "Inspect metadata and storyboards",
+          "Organize folders and collections",
+          "Manage review comments"
         ],
         "websiteURL": "https://cutsio.com",
-        "supportURL": "https://cutsio.com",
+        "supportURL": "https://cutsio.com/mcp",
         "privacyPolicyURL": "https://cutsio.com/privacy-policy",
         "termsOfServiceURL": "https://cutsio.com/terms-of-service",
         "defaultPrompt": [
